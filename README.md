@@ -1,9 +1,13 @@
 # Deny Everything: The Cat on the Keyboard
 
-One frame: a chubby orange cat caught sitting on the keyboard, paw still on the keys, wide-eyed innocent denial on its face, and the gibberish it typed glowing on the screen behind it — highlighted line and all.
+One frame: a chubby orange cat caught sitting on the keyboard, paw
+still on the keys, wide-eyed innocent denial on its face, and the
+gibberish it typed glowing on the screen behind it — highlighted
+"SEND TO ALL" line and all. The cat, for the record, denies
+everything.
 
-A make.fun bounty entry. `main.py` (Python standard library only) writes
-the entry to `/output/entry.png`.
+A make.fun bounty entry. `main.py` (Python standard library only)
+writes the entry to `/output/entry.png`.
 
 Bounty: https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7
 
